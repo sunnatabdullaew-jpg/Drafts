@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    @apply bg-[#d8eeff] text-slate-900 dark:bg-[#0d1233] dark:text-white transition-colors duration-300 overflow-x-hidden;
+  }
+}
+
+.theme-transition {
+  @apply transition-colors duration-300 ease-in-out;
+}
+
+/* Authentic Brawl Stars 3D Game Card */
+.bs-panel {
+  @apply rounded-2xl border-[3px] border-slate-950 shadow-[0_6px_0_#090d16] bg-white/95 dark:bg-navy-900/95 transition-colors duration-300;
+}
+
+/* Chunky 3D Game Button */
+.bs-btn {
+  @apply relative inline-flex items-center justify-center gap-2 font-heading font-bold tracking-wide rounded-xl border-[3px] border-slate-950 shadow-[0_4px_0_#090d16] transition-all duration-150 select-none active:translate-y-[3px] active:shadow-[0_1px_0_#090d16];
+}
+
+/* Comic text stroke / drop shadow */
+.bs-text-stroke {
+  text-shadow:
+    -2px -2px 0 #090d16,
+     2px -2px 0 #090d16,
+    -2px  2px 0 #090d16,
+     2px  2px 0 #090d16,
+     0px  4px 0 #090d16;
+}
+
+.bs-text-stroke-sm {
+  text-shadow:
+    -1px -1px 0 #090d16,
+     1px -1px 0 #090d16,
+    -1px  1px 0 #090d16,
+     1px  1px 0 #090d16,
+     0px  2px 0 #090d16;
+}
+
+/* Diagonal cartoon stripes */
+.bs-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.08) 0px,
+    rgba(255, 255, 255, 0.08) 12px,
+    transparent 12px,
+    transparent 24px
+  );
+}
+
+/* Custom game scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-sky-100 dark:bg-navy-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-blue-400 dark:bg-purple-600 rounded-full border-2 border-slate-950;
+}
